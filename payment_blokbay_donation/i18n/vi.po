@@ -35,6 +35,12 @@ msgid "Add suggested amounts or allow a custom amount."
 msgstr "Thêm các số tiền gợi ý hoặc cho phép số tiền tự do."
 
 #. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Add your wallet"
+msgstr "Thêm ví của bạn"
+
+#. module: payment_blokbay_donation
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__slug
 msgid "Address"
 msgstr "Địa chỉ"
@@ -78,6 +84,24 @@ msgid "Blockchain transaction: %s"
 msgstr "Giao dịch blockchain: %s"
 
 #. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Blokbay"
+msgstr "Blokbay"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+msgstr "Hiện không thể liên lạc với Blokbay nên không hiển thị được trạng thái. Hãy tải lại trang này sau một phút."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created."
+msgstr "Blokbay không chấp nhận khóa bí mật đã lưu (khóa đã bị thay hoặc nhập sai): không thể tạo thanh toán."
+
+#. module: payment_blokbay_donation
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__campaign_id
 msgid "Campaign"
 msgstr "Chiến dịch"
@@ -102,6 +126,18 @@ msgstr "Coin"
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__company_id
 msgid "Company"
 msgstr "Công ty"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Connect your Blokbay account in the Blokbay payment provider (one click): this module uses its keys."
+msgstr "Hãy kết nối tài khoản Blokbay trong nhà cung cấp thanh toán Blokbay (một cú nhấp): mô-đun này dùng khóa của nó."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Connected: the API keys are valid."
+msgstr "Đã kết nối: các khóa API hợp lệ."
 
 #. module: payment_blokbay_donation
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__ip_hash
@@ -163,6 +199,11 @@ msgstr "Thanh toán bằng crypto hiện không khả dụng."
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__currency_id
 msgid "Currency"
 msgstr "Tiền tệ"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__allow_custom
+msgid "Custom Amount"
+msgstr "Số tiền tự do"
 
 #. module: payment_blokbay_donation
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_list
@@ -264,11 +305,6 @@ msgid "Followers (Partners)"
 msgstr "Người theo dõi (Đối tác)"
 
 #. module: payment_blokbay_donation
-#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__allow_custom
-msgid "Custom Amount"
-msgstr "Số tiền tự do"
-
-#. module: payment_blokbay_donation
 #. odoo-python
 #: code:addons/payment_blokbay_donation/controllers/main.py:0
 msgid "From %(min)s to %(max)s %(currency)s."
@@ -330,9 +366,21 @@ msgid "Last Updated on"
 msgstr "Cập nhật lần cuối vào"
 
 #. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Last payment received: %(amount)s %(currency)s on %(date)s."
+msgstr "Khoản thanh toán gần nhất đã nhận: %(amount)s %(currency)s vào %(date)s."
+
+#. module: payment_blokbay_donation
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
 msgid "Links are not allowed in the message."
 msgstr "Không được phép chèn liên kết trong lời nhắn."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Make a 1 USD test payment"
+msgstr "Thực hiện thanh toán thử 1 USD"
 
 #. module: payment_blokbay_donation
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__max_amount
@@ -375,6 +423,24 @@ msgid "No funds were sent. You can try again."
 msgstr "Chưa có khoản tiền nào được gửi. Bạn có thể thử lại."
 
 #. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page."
+msgstr "Chưa có thông báo thanh toán nào tới trang web này. Hãy gửi một sự kiện thử từ bảng điều khiển Blokbay rồi tải lại trang này."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet."
+msgstr "Chưa nhận được khoản thanh toán nào. Hãy thực hiện một khoản thanh toán thử thật 1 USD và xem nó về ví của bạn."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "No wallet address yet: customers cannot pay until you add the address where you want to be paid."
+msgstr "Chưa có địa chỉ ví: khách hàng không thể thanh toán cho đến khi bạn thêm địa chỉ nhận tiền."
+
+#. module: payment_blokbay_donation
 #: model:ir.model.fields.selection,name:payment_blokbay_donation.selection__blokbay_donation__state__cancel
 msgid "Not paid"
 msgstr "Chưa thanh toán"
@@ -410,6 +476,11 @@ msgid "Open page"
 msgstr "Mở trang"
 
 #. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_campaign_form
+msgid "Open the Blokbay payment provider"
+msgstr "Mở nhà cung cấp thanh toán Blokbay"
+
+#. module: payment_blokbay_donation
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
 msgid "Other amount"
 msgstr "Số tiền khác"
@@ -435,6 +506,24 @@ msgstr "Ngày thanh toán"
 #: model:ir.model,name:payment_blokbay_donation.model_payment_transaction
 msgid "Payment Transaction"
 msgstr "Giao dịch thanh toán"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+msgstr "Thông báo thanh toán chưa được thiết lập: Blokbay không biết địa chỉ của trang web này, nên thanh toán chỉ được xác nhận khi khách hàng quay lại."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "Thông báo thanh toán được gửi tới một trang web khác (%s), không phải trang này."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Payment notifications work: last event received on %s."
+msgstr "Thông báo thanh toán hoạt động: sự kiện gần nhất nhận lúc %s."
 
 #. module: payment_blokbay_donation
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__is_published
@@ -469,6 +558,12 @@ msgid "SMS Delivery error"
 msgstr "Lỗi gửi SMS"
 
 #. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Send a test event"
+msgstr "Gửi sự kiện thử"
+
+#. module: payment_blokbay_donation
 #: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation_campaign__suggested
 msgid "Separated by commas; decimals with a dot."
 msgstr "Phân tách bằng dấu phẩy; số thập phân dùng dấu chấm."
@@ -486,6 +581,13 @@ msgstr "Đã bắt đầu"
 #. module: payment_blokbay_donation
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__state
 msgid "State"
+msgstr "Trạng thái"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__blokbay_status_html
+msgid "Status"
 msgstr "Trạng thái"
 
 #. module: payment_blokbay_donation
@@ -572,6 +674,12 @@ msgid "This address is already used by another donation page."
 msgstr "Địa chỉ này đã được một trang quyên góp khác sử dụng."
 
 #. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "This module uses the keys and the webhook of the Blokbay payment provider: connect or reconnect your account there (one click), once for all."
+msgstr "Mô-đun này dùng khóa và webhook của nhà cung cấp thanh toán Blokbay: hãy kết nối hoặc kết nối lại tài khoản ở đó (một cú nhấp), một lần cho tất cả."
+
+#. module: payment_blokbay_donation
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_page
 msgid "This page is not published: only your team can see it."
 msgstr "Trang này chưa được xuất bản: chỉ nhóm của bạn có thể xem."
@@ -602,7 +710,8 @@ msgid "Transaction"
 msgstr "Giao dịch"
 
 #. module: payment_blokbay_donation
-#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
 msgid "USDT, USDC, ETH, BTC or SOL, from your wallet or an exchange. The donation goes straight to our wallet."
 msgstr "USDT, USDC, ETH, BTC hoặc SOL, từ ví của bạn hoặc từ sàn giao dịch. Khoản quyên góp đi thẳng vào ví của chúng tôi."
 
@@ -610,6 +719,12 @@ msgstr "USDT, USDC, ETH, BTC hoặc SOL, từ ví của bạn hoặc từ sàn g
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_thanks
 msgid "Waiting for your payment"
 msgstr "Đang chờ bạn thanh toán"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Wallet set: your customers can pay with %s."
+msgstr "Đã thiết lập ví: khách hàng của bạn có thể thanh toán bằng %s."
 
 #. module: payment_blokbay_donation
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form

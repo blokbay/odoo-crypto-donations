@@ -35,6 +35,12 @@ msgid "Add suggested amounts or allow a custom amount."
 msgstr "أضف مبالغ مقترحة أو اسمح بمبلغ حر."
 
 #. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Add your wallet"
+msgstr "أضف محفظتك"
+
+#. module: payment_blokbay_donation
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__slug
 msgid "Address"
 msgstr "العنوان"
@@ -78,6 +84,24 @@ msgid "Blockchain transaction: %s"
 msgstr "معاملة على البلوكشين: %s"
 
 #. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Blokbay"
+msgstr "Blokbay"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+msgstr "تعذّر الوصول إلى Blokbay الآن، لذا لا يمكن عرض الحالة. أعد تحميل هذه الصفحة بعد دقيقة."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created."
+msgstr "لا يقبل Blokbay المفتاح السري المحفوظ (تم استبداله أو كُتب خطأ): لا يمكن إنشاء المدفوعات."
+
+#. module: payment_blokbay_donation
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__campaign_id
 msgid "Campaign"
 msgstr "الحملة"
@@ -102,6 +126,18 @@ msgstr "العملة"
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__company_id
 msgid "Company"
 msgstr "الشركة "
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Connect your Blokbay account in the Blokbay payment provider (one click): this module uses its keys."
+msgstr "اربط حساب Blokbay في مزوّد الدفع Blokbay (بنقرة واحدة): تستخدم هذه الوحدة مفاتيحه."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Connected: the API keys are valid."
+msgstr "متصل: مفاتيح API صالحة."
 
 #. module: payment_blokbay_donation
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__ip_hash
@@ -163,6 +199,11 @@ msgstr "الدفع بالعملات المشفرة غير متاح حاليًا.
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__currency_id
 msgid "Currency"
 msgstr "العملة"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__allow_custom
+msgid "Custom Amount"
+msgstr "مبلغ حر"
 
 #. module: payment_blokbay_donation
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_list
@@ -264,11 +305,6 @@ msgid "Followers (Partners)"
 msgstr "المتابعين (الشركاء) "
 
 #. module: payment_blokbay_donation
-#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__allow_custom
-msgid "Custom Amount"
-msgstr "مبلغ حر"
-
-#. module: payment_blokbay_donation
 #. odoo-python
 #: code:addons/payment_blokbay_donation/controllers/main.py:0
 msgid "From %(min)s to %(max)s %(currency)s."
@@ -330,9 +366,21 @@ msgid "Last Updated on"
 msgstr "آخر تحديث في"
 
 #. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Last payment received: %(amount)s %(currency)s on %(date)s."
+msgstr "آخر دفعة مستلمة: %(amount)s %(currency)s في %(date)s."
+
+#. module: payment_blokbay_donation
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
 msgid "Links are not allowed in the message."
 msgstr "لا يُسمح بالروابط في الرسالة."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Make a 1 USD test payment"
+msgstr "نفّذ دفعة تجريبية بقيمة 1 USD"
 
 #. module: payment_blokbay_donation
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__max_amount
@@ -375,6 +423,24 @@ msgid "No funds were sent. You can try again."
 msgstr "لم تُرسل أي أموال. يمكنك المحاولة مرة أخرى."
 
 #. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page."
+msgstr "لم يصل أي إشعار دفع إلى هذا الموقع بعد. أرسل حدثًا تجريبيًا من لوحة تحكم Blokbay ثم أعد تحميل هذه الصفحة."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet."
+msgstr "لم تُستلم أي دفعة بعد. نفّذ دفعة تجريبية حقيقية بقيمة 1 USD وشاهدها تصل إلى محفظتك."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "No wallet address yet: customers cannot pay until you add the address where you want to be paid."
+msgstr "لا يوجد عنوان محفظة بعد: لن يتمكن العملاء من الدفع حتى تضيف العنوان الذي تريد استلام المدفوعات عليه."
+
+#. module: payment_blokbay_donation
 #: model:ir.model.fields.selection,name:payment_blokbay_donation.selection__blokbay_donation__state__cancel
 msgid "Not paid"
 msgstr "لم يُدفع"
@@ -410,6 +476,11 @@ msgid "Open page"
 msgstr "فتح الصفحة"
 
 #. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_campaign_form
+msgid "Open the Blokbay payment provider"
+msgstr "فتح مزوّد الدفع Blokbay"
+
+#. module: payment_blokbay_donation
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
 msgid "Other amount"
 msgstr "مبلغ آخر"
@@ -435,6 +506,24 @@ msgstr "تاريخ الدفع"
 #: model:ir.model,name:payment_blokbay_donation.model_payment_transaction
 msgid "Payment Transaction"
 msgstr "معاملة الدفع "
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+msgstr "إشعارات الدفع غير مضبوطة: لا يعرف Blokbay عنوان هذا الموقع، لذا لا تُؤكَّد المدفوعات إلا عند عودة العميل."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "إشعارات الدفع تذهب إلى موقع آخر (%s) لا إلى هذا الموقع."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Payment notifications work: last event received on %s."
+msgstr "إشعارات الدفع تعمل: آخر حدث استُلم في %s."
 
 #. module: payment_blokbay_donation
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__is_published
@@ -469,6 +558,12 @@ msgid "SMS Delivery error"
 msgstr "خطأ في تسليم الرسائل النصية القصيرة "
 
 #. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Send a test event"
+msgstr "أرسل حدثًا تجريبيًا"
+
+#. module: payment_blokbay_donation
 #: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation_campaign__suggested
 msgid "Separated by commas; decimals with a dot."
 msgstr "مفصولة بفواصل؛ الكسور العشرية بنقطة."
@@ -487,6 +582,13 @@ msgstr "بدأ"
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__state
 msgid "State"
 msgstr "الحالة "
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__blokbay_status_html
+msgid "Status"
+msgstr "الحالة"
 
 #. module: payment_blokbay_donation
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__suggested
@@ -572,6 +674,12 @@ msgid "This address is already used by another donation page."
 msgstr "هذا العنوان مستخدم بالفعل في صفحة تبرع أخرى."
 
 #. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "This module uses the keys and the webhook of the Blokbay payment provider: connect or reconnect your account there (one click), once for all."
+msgstr "تستخدم هذه الوحدة مفاتيح وwebhook مزوّد الدفع Blokbay: اربط حسابك أو أعد ربطه هناك (بنقرة واحدة) مرة واحدة للجميع."
+
+#. module: payment_blokbay_donation
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_page
 msgid "This page is not published: only your team can see it."
 msgstr "هذه الصفحة غير منشورة: لا يراها إلا فريقك."
@@ -602,7 +710,8 @@ msgid "Transaction"
 msgstr "معاملة"
 
 #. module: payment_blokbay_donation
-#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
 msgid "USDT, USDC, ETH, BTC or SOL, from your wallet or an exchange. The donation goes straight to our wallet."
 msgstr "USDT أو USDC أو ETH أو BTC أو SOL، من محفظتك أو من منصة تداول. يصل التبرع مباشرة إلى محفظتنا."
 
@@ -610,6 +719,12 @@ msgstr "USDT أو USDC أو ETH أو BTC أو SOL، من محفظتك أو من 
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_thanks
 msgid "Waiting for your payment"
 msgstr "في انتظار دفعتك"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Wallet set: your customers can pay with %s."
+msgstr "المحفظة مضبوطة: يمكن لعملائك الدفع بـ %s."
 
 #. module: payment_blokbay_donation
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form

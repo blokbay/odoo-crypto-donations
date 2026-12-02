@@ -10,6 +10,7 @@ from odoo.exceptions import UserError, ValidationError
 
 from odoo.addons.payment_blokbay import const
 
+from . import blokbay_status
 from . import donation_form as F
 
 
@@ -39,8 +40,21 @@ class BlokbayDonationCampaign(models.Model):
     total_paid = fields.Monetary(compute='_compute_totals', currency_field='currency_id')
     count_paid = fields.Integer(compute='_compute_totals', string="Donations")
     url = fields.Char(compute='_compute_url', string="Page")
+    blokbay_status_html = fields.Html(string="Status", compute='_compute_blokbay_status', sanitize=False, groups='website.group_website_designer,base.group_system')
 
     _sql_constraints = [('slug_uniq', 'unique(slug)', "This address is already used by another donation page.")]
+
+    @api.depends_context('uid', 'lang', 'company')
+    def _compute_blokbay_status(self):
+        html = blokbay_status.status_html(self.env) if self.env.user.has_group('website.group_website_designer') or self.env.is_superuser() else False
+        for campaign in self:
+            campaign.blokbay_status_html = html
+
+    def action_blokbay_open_provider(self):
+        return blokbay_status.open_provider(self.env)
+
+    def _coin_note(self):
+        return blokbay_status.only_my_coins(self.env, _("USDT, USDC, ETH, BTC or SOL, from your wallet or an exchange. The donation goes straight to our wallet."))
 
     def _compute_totals(self):
         for c in self:

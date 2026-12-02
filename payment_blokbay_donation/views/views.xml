@@ -23,6 +23,10 @@
         <field name="arch" type="xml">
             <form>
                 <sheet>
+                    <div id="blokbay-connect-box" class="mb-3" groups="website.group_website_designer">
+                        <field name="blokbay_status_html" nolabel="1" readonly="1"/>
+                        <button name="action_blokbay_open_provider" type="object" class="btn-primary" id="blokbay-connect-open" string="Open the Blokbay payment provider"/>
+                    </div>
                     <div class="oe_button_box" name="button_box">
                         <button name="action_view_donations" type="object" class="oe_stat_button" icon="fa-heart">
                             <field name="count_paid" widget="statinfo" string="Donations"/>

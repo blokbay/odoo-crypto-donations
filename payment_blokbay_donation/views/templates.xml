@@ -60,7 +60,7 @@
             </div>
             <div class="d-none" aria-hidden="true"><label for="bb_website">Website</label><input id="bb_website" name="website" tabindex="-1" autocomplete="off"/></div>
             <button type="submit" class="btn btn-primary btn-lg">Donate in crypto</button>
-            <p class="small text-muted mt-2 mb-0">USDT, USDC, ETH, BTC or SOL, from your wallet or an exchange. The donation goes straight to our wallet.</p>
+            <p class="small text-muted mt-2 mb-0" t-out="campaign._coin_note()"/>
         </form>
     </template>
 
