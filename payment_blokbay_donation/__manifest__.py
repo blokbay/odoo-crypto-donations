@@ -1,7 +1,7 @@
 # License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0).
 {
     'name': "Crypto Donations",
-    'version': '18.0.1.1.0',
+    'version': '18.0.1.1.1',
     'category': 'Website/Website',
     'summary': "Blokbay crypto donations (USDT, USDC, BTC): donate page for your website with suggested amounts, custom amount with limits, purposes, thank-you page and email, donation list. Funds go straight to your wallet.",
     'description': " ",
