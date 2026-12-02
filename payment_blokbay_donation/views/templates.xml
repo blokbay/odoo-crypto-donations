@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo>
+    <template id="donation_form" name="Crypto donation form">
+        <form method="post" t-attf-action="/crypto-donation/#{campaign.slug}/donate" class="o_blokbay_donation">
+            <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+            <div t-if="errors" class="alert alert-warning" role="alert">
+                <t t-if="'rate' in errors">Too many donations from this connection in the last hour. Try again later.</t>
+                <t t-elif="'payment' in errors">The crypto payment could not be started. Try again in a few minutes.</t>
+                <t t-else="">Check the highlighted fields.</t>
+            </div>
+            <fieldset class="mb-3">
+                <legend class="fs-6 fw-bold">Amount <span class="badge text-bg-light" t-out="data['currency']"/></legend>
+                <div class="d-flex flex-wrap gap-2">
+                    <t t-foreach="suggested" t-as="s">
+                        <input type="radio" class="btn-check" name="amount_choice" t-att-id="'bb_amt_%s' % s_index" t-att-value="s[1]"
+                               t-att-checked="(form.get('amount_choice') == s[1]) or (not form and s_index == 0) or None"/>
+                        <label class="btn btn-outline-primary" t-att-for="'bb_amt_%s' % s_index"><t t-out="s[1]"/> <t t-out="data['currency']"/></label>
+                    </t>
+                    <t t-if="data['allow_custom']">
+                        <input type="radio" class="btn-check" name="amount_choice" id="bb_amt_custom" value="custom"
+                               t-att-checked="form.get('amount_choice') == 'custom' or (not suggested) or None"/>
+                        <label class="btn btn-outline-primary" for="bb_amt_custom">Other amount</label>
+                    </t>
+                </div>
+                <div t-if="data['allow_custom']" class="mt-2">
+                    <input type="number" inputmode="decimal" name="amount_custom" t-att-min="min_txt" t-att-max="max_txt" t-att-step="step"
+                           t-att-value="form.get('amount_custom')" t-attf-class="form-control #{'is-invalid' if 'amount' in errors else ''}"
+                           style="max-width:14rem" aria-label="Other amount"/>
+                    <div class="form-text" t-out="limits_txt"/>
+                </div>
+                <div t-if="'amount' in errors" class="text-danger small mt-1">Choose an amount or enter one within the limits.</div>
+            </fieldset>
+            <div t-if="data['purposes']" class="mb-3">
+                <label class="form-label fw-bold" for="bb_purpose">Purpose</label>
+                <select id="bb_purpose" name="purpose" t-attf-class="form-select #{'is-invalid' if 'purpose' in errors else ''}" style="max-width:24rem">
+                    <option t-foreach="data['purposes']" t-as="p" t-att-value="p" t-att-selected="form.get('purpose') == p or None"><t t-out="p"/></option>
+                </select>
+            </div>
+            <div class="row g-2 mb-3">
+                <div class="col-md-6">
+                    <label class="form-label" for="bb_name">Your name</label>
+                    <input id="bb_name" name="name" required="required" maxlength="80" t-att-value="form.get('name') or (not request.env.user._is_public() and request.env.user.name) or ''"
+                           t-attf-class="form-control #{'is-invalid' if 'name' in errors else ''}" autocomplete="name"/>
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label" for="bb_email">Email (for the receipt)</label>
+                    <input id="bb_email" type="email" name="email" required="required" maxlength="120" t-att-value="form.get('email') or (not request.env.user._is_public() and request.env.user.email) or ''"
+                           t-attf-class="form-control #{'is-invalid' if 'email' in errors else ''}" autocomplete="email"/>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label class="form-label" for="bb_message">Message (optional)</label>
+                <textarea id="bb_message" name="message" maxlength="500" rows="2" t-attf-class="form-control #{'is-invalid' if 'message' in errors else ''}"><t t-out="form.get('message') or ''"/></textarea>
+                <div t-if="'message' in errors" class="text-danger small mt-1">Links are not allowed in the message.</div>
+            </div>
+            <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox" name="anonymous" id="bb_anon" value="1" t-att-checked="form.get('anonymous') or None"/>
+                <label class="form-check-label" for="bb_anon">Do not show my name in public</label>
+            </div>
+            <div class="d-none" aria-hidden="true"><label for="bb_website">Website</label><input id="bb_website" name="website" tabindex="-1" autocomplete="off"/></div>
+            <button type="submit" class="btn btn-primary btn-lg">Donate in crypto</button>
+            <p class="small text-muted mt-2 mb-0">USDT, USDC, ETH, BTC or SOL, from your wallet or an exchange. The donation goes straight to our wallet.</p>
+        </form>
+    </template>
+
+    <template id="donation_page" name="Crypto donation page">
+        <t t-call="website.layout">
+            <t t-set="additional_title" t-value="campaign.name"/>
+            <div id="wrap" class="oe_structure">
+                <section class="container py-5" style="max-width:46rem">
+                    <h1 class="mb-3" t-out="campaign.name"/>
+                    <div t-if="not campaign.is_published" class="alert alert-info">This page is not published: only your team can see it.</div>
+                    <p t-if="campaign.description" class="lead" style="white-space:pre-line" t-out="campaign.description"/>
+                    <t t-call="payment_blokbay_donation.donation_form"/>
+                </section>
+            </div>
+        </t>
+    </template>
+
+    <template id="donation_thanks" name="Crypto donation: thank you">
+        <t t-call="website.layout">
+            <t t-set="additional_title" t-value="campaign.name"/>
+            <div id="wrap">
+                <section class="container py-5" style="max-width:46rem">
+                    <t t-if="donation.state == 'paid'">
+                        <h1 class="mb-3" t-out="donation._thanks_title()"/>
+                        <p class="lead" style="white-space:pre-line" t-out="campaign.thanks_message"/>
+                        <p class="fw-bold" t-out="donation._summary_txt()"/>
+                        <p t-if="donation.tx_hash" class="small text-muted text-break" t-out="donation._hash_txt()"/>
+                    </t>
+                    <t t-elif="donation.state == 'cancel'">
+                        <h1 class="mb-3">The donation was not completed</h1>
+                        <p>No funds were sent. You can try again.</p>
+                        <a class="btn btn-primary" t-attf-href="/crypto-donation/#{campaign.slug}">Donate in crypto</a>
+                    </t>
+                    <t t-else="">
+                        <h1 class="mb-3">Waiting for your payment</h1>
+                        <p>As soon as the payment is confirmed on the blockchain this page shows it and you receive an email.</p>
+                        <a class="btn btn-secondary" t-attf-href="/crypto-donation/thanks/#{donation.id}?token=#{donation.access_token}">Refresh</a>
+                    </t>
+                </section>
+            </div>
+        </t>
+    </template>
+</odoo>
