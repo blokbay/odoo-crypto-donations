@@ -5,7 +5,7 @@ from datetime import timedelta
 from odoo import _, fields, http
 from odoo.exceptions import UserError, ValidationError
 from odoo.http import request
-from odoo.tools import consteq
+from odoo.tools import consteq, email_normalize
 
 from odoo.addons.payment.controllers.post_processing import PaymentPostProcessing
 
@@ -67,7 +67,12 @@ class BlokbayDonationController(http.Controller):
 
     def _partner(self, values):
         Partner = request.env['res.partner'].sudo()
-        partner = Partner.search([('email', '=ilike', values['email'])], limit=1)
+        email = email_normalize(values['email'])
+        # An anonymous visitor reuses a contact only on the exact normalized address ('=' has no wildcard characters, unlike =ilike)
+        # and never the contact of an internal user. Otherwise a new contact is created.
+        partner = Partner.browse()
+        if email:
+            partner = Partner.search([('email_normalized', '=', email), ('partner_share', '=', True)], limit=1)
         return partner or Partner.create({'name': values['name'], 'email': values['email']})
 
     @http.route(['/crypto-donation/thanks/<int:donation_id>'], type='http', auth='public', website=True, sitemap=False)
