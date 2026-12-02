@@ -35,6 +35,12 @@ msgid "Add suggested amounts or allow a custom amount."
 msgstr "추천 금액을 추가하거나 자유 금액을 허용하세요."
 
 #. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Add your wallet"
+msgstr "지갑 추가"
+
+#. module: payment_blokbay_donation
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__slug
 msgid "Address"
 msgstr "주소"
@@ -78,6 +84,24 @@ msgid "Blockchain transaction: %s"
 msgstr "블록체인 거래: %s"
 
 #. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Blokbay"
+msgstr "Blokbay"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+msgstr "지금은 Blokbay에 연결할 수 없어 상태를 표시할 수 없습니다. 1분 뒤에 이 페이지를 새로 고치세요."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created."
+msgstr "Blokbay가 저장된 비밀 키를 받아들이지 않습니다(교체되었거나 잘못 입력됨). 결제를 만들 수 없습니다."
+
+#. module: payment_blokbay_donation
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__campaign_id
 msgid "Campaign"
 msgstr "캠페인"
@@ -102,6 +126,18 @@ msgstr "코인"
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__company_id
 msgid "Company"
 msgstr "회사"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Connect your Blokbay account in the Blokbay payment provider (one click): this module uses its keys."
+msgstr "Blokbay 결제 제공업체에서 Blokbay 계정을 연결하세요(클릭 한 번). 이 모듈은 그 키를 사용합니다."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Connected: the API keys are valid."
+msgstr "연결됨: API 키가 유효합니다."
 
 #. module: payment_blokbay_donation
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__ip_hash
@@ -163,6 +199,11 @@ msgstr "지금은 암호화폐 결제를 사용할 수 없습니다."
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__currency_id
 msgid "Currency"
 msgstr "통화"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__allow_custom
+msgid "Custom Amount"
+msgstr "자유 금액"
 
 #. module: payment_blokbay_donation
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_list
@@ -264,11 +305,6 @@ msgid "Followers (Partners)"
 msgstr "팔로워 (협력사)"
 
 #. module: payment_blokbay_donation
-#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__allow_custom
-msgid "Custom Amount"
-msgstr "자유 금액"
-
-#. module: payment_blokbay_donation
 #. odoo-python
 #: code:addons/payment_blokbay_donation/controllers/main.py:0
 msgid "From %(min)s to %(max)s %(currency)s."
@@ -330,9 +366,21 @@ msgid "Last Updated on"
 msgstr "최근 갱신 일자"
 
 #. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Last payment received: %(amount)s %(currency)s on %(date)s."
+msgstr "마지막으로 받은 결제: %(amount)s %(currency)s, %(date)s."
+
+#. module: payment_blokbay_donation
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
 msgid "Links are not allowed in the message."
 msgstr "메시지에 링크는 허용되지 않습니다."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Make a 1 USD test payment"
+msgstr "1 USD 테스트 결제하기"
 
 #. module: payment_blokbay_donation
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__max_amount
@@ -375,6 +423,24 @@ msgid "No funds were sent. You can try again."
 msgstr "자금이 전송되지 않았습니다. 다시 시도할 수 있습니다."
 
 #. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page."
+msgstr "아직 이 사이트에 도착한 결제 알림이 없습니다. Blokbay 대시보드에서 테스트 이벤트를 보내고 이 페이지를 새로 고치세요."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet."
+msgstr "아직 받은 결제가 없습니다. 1 USD 실제 테스트 결제를 하고 지갑에 도착하는 것을 확인하세요."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "No wallet address yet: customers cannot pay until you add the address where you want to be paid."
+msgstr "아직 지갑 주소가 없습니다. 결제받을 주소를 추가하기 전에는 고객이 결제할 수 없습니다."
+
+#. module: payment_blokbay_donation
 #: model:ir.model.fields.selection,name:payment_blokbay_donation.selection__blokbay_donation__state__cancel
 msgid "Not paid"
 msgstr "미결제"
@@ -410,6 +476,11 @@ msgid "Open page"
 msgstr "페이지 열기"
 
 #. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_campaign_form
+msgid "Open the Blokbay payment provider"
+msgstr "Blokbay 결제 제공업체 열기"
+
+#. module: payment_blokbay_donation
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
 msgid "Other amount"
 msgstr "다른 금액"
@@ -435,6 +506,24 @@ msgstr "결제일"
 #: model:ir.model,name:payment_blokbay_donation.model_payment_transaction
 msgid "Payment Transaction"
 msgstr "지불 거래"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+msgstr "결제 알림이 설정되지 않았습니다. Blokbay가 이 사이트의 주소를 모르기 때문에 고객이 돌아올 때만 결제가 확인됩니다."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "결제 알림이 이 사이트가 아닌 다른 사이트(%s)로 전송되고 있습니다."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Payment notifications work: last event received on %s."
+msgstr "결제 알림이 정상 작동합니다. 마지막 이벤트 수신: %s."
 
 #. module: payment_blokbay_donation
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__is_published
@@ -469,6 +558,12 @@ msgid "SMS Delivery error"
 msgstr "SMS 전송 오류"
 
 #. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Send a test event"
+msgstr "테스트 이벤트 보내기"
+
+#. module: payment_blokbay_donation
 #: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation_campaign__suggested
 msgid "Separated by commas; decimals with a dot."
 msgstr "쉼표로 구분, 소수는 마침표."
@@ -487,6 +582,13 @@ msgstr "시작됨"
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__state
 msgid "State"
 msgstr "시/도"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__blokbay_status_html
+msgid "Status"
+msgstr "상태"
 
 #. module: payment_blokbay_donation
 #: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__suggested
@@ -572,6 +674,12 @@ msgid "This address is already used by another donation page."
 msgstr "이 주소는 다른 기부 페이지에서 이미 사용 중입니다."
 
 #. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "This module uses the keys and the webhook of the Blokbay payment provider: connect or reconnect your account there (one click), once for all."
+msgstr "이 모듈은 Blokbay 결제 제공업체의 키와 웹훅을 사용합니다. 계정은 그곳에서 한 번(클릭 한 번)만 연결하거나 다시 연결하면 모든 모듈에 적용됩니다."
+
+#. module: payment_blokbay_donation
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_page
 msgid "This page is not published: only your team can see it."
 msgstr "이 페이지는 게시되지 않았습니다. 팀만 볼 수 있습니다."
@@ -602,7 +710,8 @@ msgid "Transaction"
 msgstr "거래"
 
 #. module: payment_blokbay_donation
-#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
 msgid "USDT, USDC, ETH, BTC or SOL, from your wallet or an exchange. The donation goes straight to our wallet."
 msgstr "USDT, USDC, ETH, BTC 또는 SOL로, 지갑이나 거래소에서. 기부금은 저희 지갑으로 바로 들어옵니다."
 
@@ -610,6 +719,12 @@ msgstr "USDT, USDC, ETH, BTC 또는 SOL로, 지갑이나 거래소에서. 기부
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_thanks
 msgid "Waiting for your payment"
 msgstr "결제를 기다리는 중"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/blokbay_status.py:0
+msgid "Wallet set: your customers can pay with %s."
+msgstr "지갑 설정됨: 고객이 %s(으)로 결제할 수 있습니다."
 
 #. module: payment_blokbay_donation
 #: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form

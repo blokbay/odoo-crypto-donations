@@ -99,3 +99,17 @@ class TestCryptoDonation(HttpCase):
     def test_unpublished_hidden(self):
         self.campaign.is_published = False
         self.assertEqual(self.url_open('/crypto-donation/school-fund').status_code, 404)
+
+    def test_status_panel_and_coin_note(self):
+        """ The status of the account is shown (no key, no connection of its own) and the coins follow the Blokbay account. """
+        self.provider.write({'state': 'disabled', 'blokbay_secret_key': False})
+        html = self.campaign.blokbay_status_html
+        self.assertIn('id="blokbay-connect-shared"', html)
+        self.assertNotIn('id="blokbay-status"', html)
+        self.assertNotIn('blokbay-connect-button', html)
+        action = self.campaign.action_blokbay_open_provider()
+        self.assertEqual((action['res_model'], action['res_id']), ('payment.provider', self.provider.id))
+        self.provider.blokbay_coins = '["USDC", "USDT", "ETH"]'
+        self.assertIn('USDT, USDC, ETH, from your wallet', self.campaign._coin_note())
+        self.provider.blokbay_coins = '[]'
+        self.assertIn('USDT, USDC, ETH, BTC or SOL', self.campaign._coin_note())
