@@ -1,5 +1,7 @@
 # Blokbay Crypto Donations for Odoo 17 and 18: crypto donation pages with suggested and custom amounts, USDT, USDC, Bitcoin, ETH, SOL. 1% fee.
 
+> **Decentralized crypto payment gateway** by [Blokbay](https://blokbay.com/crypto-payment-gateway): non-custodial, each payment is settled on the blockchain and goes straight to your own wallet, never to a Blokbay wallet. The 1% fee is withheld in the same transaction.
+
 Donation pages /crypto-donation/<page> with suggested amounts, custom amount with minimum and maximum, purposes; amounts checked on the server; thank-you page and email; list of donations in the backend.
 
 **All Blokbay crypto payment plugins and guides: https://blokbay.com/crypto-payment-gateway#plugins**
