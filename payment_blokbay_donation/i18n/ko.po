@@ -1,0 +1,642 @@
+# Translation of Odoo module payment_blokbay_donation.
+# Original texts in English; translations by Blokbay (generic Odoo words from Odoo).
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Language: ko\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
+"Last-Translator: Blokbay <mail@blokbay.com>\n"
+"Language-Team: Blokbay\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__access_token
+msgid "Access Token"
+msgstr "사용 권한 토큰"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_needaction
+msgid "Action Needed"
+msgstr "조치 필요"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__active
+msgid "Active"
+msgstr "활성화"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Add suggested amounts or allow a custom amount."
+msgstr "추천 금액을 추가하거나 자유 금액을 허용하세요."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__slug
+msgid "Address"
+msgstr "주소"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Address: lowercase letters, numbers and hyphens, for example support-our-work."
+msgstr "주소: 영문 소문자, 숫자, 하이픈. 예: support-our-work."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__amount
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Amount"
+msgstr "금액"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__anonymous
+msgid "Anonymous"
+msgstr "익명"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_thanks
+msgid "As soon as the payment is confirmed on the blockchain this page shows it and you receive an email."
+msgstr "블록체인에서 결제가 확인되는 즉시 이 페이지에 표시되고 이메일이 발송됩니다."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_attachment_count
+msgid "Attachment Count"
+msgstr "첨부 파일 수"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__tx_hash
+msgid "Blockchain Transaction"
+msgstr "블록체인 거래"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Blockchain transaction: %s"
+msgstr "블록체인 거래: %s"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__campaign_id
+msgid "Campaign"
+msgstr "캠페인"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Check the highlighted fields."
+msgstr "강조 표시된 항목을 확인하세요."
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Choose an amount or enter one within the limits."
+msgstr "금액을 선택하거나 한도 안에서 입력하세요."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__coin
+msgid "Coin"
+msgstr "코인"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__company_id
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__company_id
+msgid "Company"
+msgstr "회사"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__ip_hash
+msgid "Connection Hash"
+msgstr "연결 해시"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__partner_id
+msgid "Contact"
+msgstr "연락처"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__create_uid
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__create_uid
+msgid "Created by"
+msgstr "작성자"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__create_date
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__create_date
+msgid "Created on"
+msgstr "작성일자"
+
+#. module: payment_blokbay_donation
+#: model:ir.model,name:payment_blokbay_donation.model_blokbay_donation
+msgid "Crypto Donation"
+msgstr "암호화폐 기부"
+
+#. module: payment_blokbay_donation
+#: model:ir.model,name:payment_blokbay_donation.model_blokbay_donation_campaign
+msgid "Crypto Donation Page"
+msgstr "암호화폐 기부 페이지"
+
+#. module: payment_blokbay_donation
+#: model:ir.actions.act_window,name:payment_blokbay_donation.action_blokbay_donation_campaigns
+msgid "Crypto Donation Pages"
+msgstr "암호화폐 기부 페이지"
+
+#. module: payment_blokbay_donation
+#: model:ir.actions.act_window,name:payment_blokbay_donation.action_blokbay_donations
+#: model:ir.ui.menu,name:payment_blokbay_donation.menu_blokbay_donation_root
+msgid "Crypto Donations"
+msgstr "암호화폐 기부"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Crypto donations accept %s."
+msgstr "암호화폐 기부는 %s를 지원합니다."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Crypto payments are not available right now."
+msgstr "지금은 암호화폐 결제를 사용할 수 없습니다."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__currency_id
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__currency_id
+msgid "Currency"
+msgstr "통화"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_list
+msgid "Date"
+msgstr "날짜"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Dear %s,"
+msgstr "%s님께,"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__description
+msgid "Description"
+msgstr "설명"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__display_name
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__display_name
+msgid "Display Name"
+msgstr "표시명"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Do not show my name in public"
+msgstr "내 이름을 공개하지 않음"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_thanks
+msgid "Donate in crypto"
+msgstr "암호화폐로 기부하기"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__donation_ids
+msgid "Donation"
+msgstr "후원"
+
+#. module: payment_blokbay_donation
+#: model:ir.ui.menu,name:payment_blokbay_donation.menu_blokbay_donation_campaigns
+msgid "Donation Pages"
+msgstr "기부 페이지"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Donation paid: %(amount)s %(currency)s."
+msgstr "기부 결제 완료: %(amount)s %(currency)s."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Donation: %(amount)s %(currency)s"
+msgstr "기부: %(amount)s %(currency)s"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Donation: %(amount)s %(currency)s (%(purpose)s)"
+msgstr "기부: %(amount)s %(currency)s (%(purpose)s)"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Donation: %(amount)s %(currency)s to %(campaign)s."
+msgstr "기부: %(campaign)s에 %(amount)s %(currency)s."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__count_paid
+#: model:ir.ui.menu,name:payment_blokbay_donation.menu_blokbay_donations
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_campaign_form
+msgid "Donations"
+msgstr "기부"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__name
+msgid "Donor"
+msgstr "기부자"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__email
+msgid "Email"
+msgstr "이메일"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Email (for the receipt)"
+msgstr "이메일 (영수증용)"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_follower_ids
+msgid "Followers"
+msgstr "팔로워"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "팔로워 (협력사)"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__allow_custom
+msgid "Custom Amount"
+msgstr "자유 금액"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/controllers/main.py:0
+msgid "From %(min)s to %(max)s %(currency)s."
+msgstr "%(min)s에서 %(max)s %(currency)s까지."
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_campaign_form
+msgid ""
+"General fund\n"
+"Scholarships\n"
+"Equipment"
+msgstr ""
+"일반 기금\n"
+"장학금\n"
+"장비"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_search
+msgid "Group By"
+msgstr "그룹별"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__has_message
+msgid "Has Message"
+msgstr "메시지가 있습니다"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__id
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__id
+msgid "ID"
+msgstr "ID"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "만약 선택하였으면, 신규 메시지에 주의를 기울여야 합니다."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation__message_has_error
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "이 옵션을 선택하면 일부 정보가 전달 오류를 생성합니다."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_is_follower
+msgid "Is Follower"
+msgstr "팔로워임"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__write_uid
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__write_uid
+msgid "Last Updated by"
+msgstr "최근 갱신한 사람"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__write_date
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__write_date
+msgid "Last Updated on"
+msgstr "최근 갱신 일자"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Links are not allowed in the message."
+msgstr "메시지에 링크는 허용되지 않습니다."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__max_amount
+msgid "Maximum"
+msgstr "최대"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message
+msgid "Message"
+msgstr "메시지"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Message (optional)"
+msgstr "메시지 (선택)"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_has_error
+msgid "Message Delivery error"
+msgstr "메시지 전송 오류"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_ids
+msgid "Messages"
+msgstr "메시지"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__min_amount
+msgid "Minimum"
+msgstr "최소"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__network
+msgid "Network"
+msgstr "네트워크"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_thanks
+msgid "No funds were sent. You can try again."
+msgstr "자금이 전송되지 않았습니다. 다시 시도할 수 있습니다."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields.selection,name:payment_blokbay_donation.selection__blokbay_donation__state__cancel
+msgid "Not paid"
+msgstr "미결제"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_needaction_counter
+msgid "Number of Actions"
+msgstr "작업 수"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_has_error_counter
+msgid "Number of errors"
+msgstr "오류 횟수"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "조치가 필요한 메시지 수"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "전송 오류가 발생한 메시지 수입니다."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation_campaign__purposes
+msgid "One per line. The donor chooses one; empty = no choice."
+msgstr "한 줄에 하나씩. 기부자가 하나를 선택합니다. 비우면 = 선택 없음."
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_campaign_form
+msgid "Open page"
+msgstr "페이지 열기"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Other amount"
+msgstr "다른 금액"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__url
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_search
+msgid "Page"
+msgstr "페이지"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields.selection,name:payment_blokbay_donation.selection__blokbay_donation__state__paid
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_search
+msgid "Paid"
+msgstr "지급"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__paid_date
+msgid "Paid Date"
+msgstr "결제일"
+
+#. module: payment_blokbay_donation
+#: model:ir.model,name:payment_blokbay_donation.model_payment_transaction
+msgid "Payment Transaction"
+msgstr "지불 거래"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__is_published
+msgid "Published"
+msgstr "게시 완료"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__purpose
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_search
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Purpose"
+msgstr "목적"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__purposes
+msgid "Purposes"
+msgstr "용도"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__rating_ids
+msgid "Ratings"
+msgstr "평가"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_thanks
+msgid "Refresh"
+msgstr "새로 고침"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "SMS 전송 오류"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation_campaign__suggested
+msgid "Separated by commas; decimals with a dot."
+msgstr "쉼표로 구분, 소수는 마침표."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__sequence
+msgid "Sequence"
+msgstr "순서"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields.selection,name:payment_blokbay_donation.selection__blokbay_donation__state__draft
+msgid "Started"
+msgstr "시작됨"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__state
+msgid "State"
+msgstr "시/도"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__suggested
+msgid "Suggested Amounts"
+msgstr "추천 금액"
+
+#. module: payment_blokbay_donation
+#: model:blokbay.donation.campaign,name:payment_blokbay_donation.campaign_default
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_campaign_form
+msgid "Support our work"
+msgstr "저희 활동을 후원해 주세요"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Thank you for your donation to %s"
+msgstr "%s에 기부해 주셔서 감사합니다"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Thank you for your donation."
+msgstr "기부해 주셔서 감사합니다."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+#: model:blokbay.donation.campaign,thanks_message:payment_blokbay_donation.campaign_default
+msgid "Thank you for your donation. It goes straight to our wallet and helps our work."
+msgstr "기부해 주셔서 감사합니다. 기부금은 저희 지갑으로 바로 들어와 활동을 돕습니다."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Thank you, %s"
+msgstr "감사합니다, %s님"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__send_thanks_email
+msgid "Thank-you Email"
+msgstr "감사 이메일"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__thanks_message
+msgid "Thank-you Message"
+msgstr "감사 메시지"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "The crypto payment could not be started. Try again in a few minutes."
+msgstr "암호화폐 결제를 시작할 수 없습니다. 몇 분 후 다시 시도하세요."
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_thanks
+msgid "The donation was not completed"
+msgstr "기부가 완료되지 않았습니다"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation__anonymous
+msgid "The donor asked not to be named in public."
+msgstr "기부자가 이름을 공개하지 말아 달라고 요청했습니다."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "The maximum must be higher than the minimum."
+msgstr "최대 금액은 최소 금액보다 커야 합니다."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "The minimum is at least 1.00 USD."
+msgstr "최소 금액은 1.00 USD 이상입니다."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation_campaign__slug
+msgid "The page is /crypto-donation/<address>."
+msgstr "페이지 주소는 /crypto-donation/<주소>입니다."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.constraint,message:payment_blokbay_donation.constraint_blokbay_donation_campaign_slug_uniq
+msgid "This address is already used by another donation page."
+msgstr "이 주소는 다른 기부 페이지에서 이미 사용 중입니다."
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_page
+msgid "This page is not published: only your team can see it."
+msgstr "이 페이지는 게시되지 않았습니다. 팀만 볼 수 있습니다."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__name
+msgid "Title"
+msgstr "제목"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Too many donations from this connection in the last hour. Try again later."
+msgstr "지난 한 시간 동안 이 연결에서 기부가 너무 많았습니다. 나중에 다시 시도하세요."
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_list
+msgid "Total"
+msgstr "총계"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__total_paid
+msgid "Total Paid"
+msgstr "총 결제액"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__transaction_id
+msgid "Transaction"
+msgstr "거래"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "USDT, USDC, ETH, BTC or SOL, from your wallet or an exchange. The donation goes straight to our wallet."
+msgstr "USDT, USDC, ETH, BTC 또는 SOL로, 지갑이나 거래소에서. 기부금은 저희 지갑으로 바로 들어옵니다."
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_thanks
+msgid "Waiting for your payment"
+msgstr "결제를 기다리는 중"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Website"
+msgstr "웹사이트"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__website_message_ids
+msgid "Website Messages"
+msgstr "웹사이트 메시지"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation__website_message_ids
+msgid "Website communication history"
+msgstr "웹사이트 대화 이력"
+
+#. module: payment_blokbay_donation
+#: model:blokbay.donation.campaign,purposes:payment_blokbay_donation.campaign_default
+msgid "Where it is needed most"
+msgstr "가장 필요한 곳"
+
+#. module: payment_blokbay_donation
+#: model:blokbay.donation.campaign,description:payment_blokbay_donation.campaign_default
+msgid "Your donation in crypto goes straight to our wallet, with no intermediary holding the funds."
+msgstr "암호화폐 기부금은 자금을 보관하는 중개인 없이 저희 지갑으로 바로 들어옵니다."
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Your name"
+msgstr "귀하의 성명"

@@ -1,0 +1,642 @@
+# Translation of Odoo module payment_blokbay_donation.
+# Original texts in English; translations by Blokbay (generic Odoo words from Odoo).
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Language: de\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
+"Last-Translator: Blokbay <mail@blokbay.com>\n"
+"Language-Team: Blokbay\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__access_token
+msgid "Access Token"
+msgstr "Zugriffstoken"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_needaction
+msgid "Action Needed"
+msgstr "Aktion notwendig"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__active
+msgid "Active"
+msgstr "Aktiv"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Add suggested amounts or allow a custom amount."
+msgstr "Fügen Sie vorgeschlagene Beträge hinzu oder erlauben Sie einen freien Betrag."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__slug
+msgid "Address"
+msgstr "Adresse"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Address: lowercase letters, numbers and hyphens, for example support-our-work."
+msgstr "Adresse: Kleinbuchstaben, Ziffern und Bindestriche, zum Beispiel unterstuetzen-sie-uns."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__amount
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Amount"
+msgstr "Betrag"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__anonymous
+msgid "Anonymous"
+msgstr "Anonym"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_thanks
+msgid "As soon as the payment is confirmed on the blockchain this page shows it and you receive an email."
+msgstr "Sobald die Zahlung auf der Blockchain bestätigt ist, zeigt diese Seite es an und Sie erhalten eine E-Mail."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_attachment_count
+msgid "Attachment Count"
+msgstr "Anzahl Anhänge"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__tx_hash
+msgid "Blockchain Transaction"
+msgstr "Blockchain-Transaktion"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Blockchain transaction: %s"
+msgstr "Blockchain-Transaktion: %s"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__campaign_id
+msgid "Campaign"
+msgstr "Kampagne"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Check the highlighted fields."
+msgstr "Prüfen Sie die markierten Felder."
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Choose an amount or enter one within the limits."
+msgstr "Wählen Sie einen Betrag oder geben Sie einen innerhalb der Grenzen ein."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__coin
+msgid "Coin"
+msgstr "Münze"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__company_id
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__company_id
+msgid "Company"
+msgstr "Unternehmen"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__ip_hash
+msgid "Connection Hash"
+msgstr "Verbindungs-Hash"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__partner_id
+msgid "Contact"
+msgstr "Kontakt"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__create_uid
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__create_uid
+msgid "Created by"
+msgstr "Erstellt von"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__create_date
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__create_date
+msgid "Created on"
+msgstr "Erstellt am"
+
+#. module: payment_blokbay_donation
+#: model:ir.model,name:payment_blokbay_donation.model_blokbay_donation
+msgid "Crypto Donation"
+msgstr "Krypto-Spende"
+
+#. module: payment_blokbay_donation
+#: model:ir.model,name:payment_blokbay_donation.model_blokbay_donation_campaign
+msgid "Crypto Donation Page"
+msgstr "Krypto-Spendenseite"
+
+#. module: payment_blokbay_donation
+#: model:ir.actions.act_window,name:payment_blokbay_donation.action_blokbay_donation_campaigns
+msgid "Crypto Donation Pages"
+msgstr "Krypto-Spendenseiten"
+
+#. module: payment_blokbay_donation
+#: model:ir.actions.act_window,name:payment_blokbay_donation.action_blokbay_donations
+#: model:ir.ui.menu,name:payment_blokbay_donation.menu_blokbay_donation_root
+msgid "Crypto Donations"
+msgstr "Krypto-Spenden"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Crypto donations accept %s."
+msgstr "Krypto-Spenden akzeptieren %s."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Crypto payments are not available right now."
+msgstr "Krypto-Zahlungen sind derzeit nicht verfügbar."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__currency_id
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__currency_id
+msgid "Currency"
+msgstr "Währung"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_list
+msgid "Date"
+msgstr "Datum"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Dear %s,"
+msgstr "Hallo %s,"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__description
+msgid "Description"
+msgstr "Beschreibung"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__display_name
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__display_name
+msgid "Display Name"
+msgstr "Anzeigename"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Do not show my name in public"
+msgstr "Meinen Namen nicht öffentlich zeigen"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_thanks
+msgid "Donate in crypto"
+msgstr "In Krypto spenden"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__donation_ids
+msgid "Donation"
+msgstr "Spende"
+
+#. module: payment_blokbay_donation
+#: model:ir.ui.menu,name:payment_blokbay_donation.menu_blokbay_donation_campaigns
+msgid "Donation Pages"
+msgstr "Spendenseiten"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Donation paid: %(amount)s %(currency)s."
+msgstr "Spende bezahlt: %(amount)s %(currency)s."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Donation: %(amount)s %(currency)s"
+msgstr "Spende: %(amount)s %(currency)s"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Donation: %(amount)s %(currency)s (%(purpose)s)"
+msgstr "Spende: %(amount)s %(currency)s (%(purpose)s)"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Donation: %(amount)s %(currency)s to %(campaign)s."
+msgstr "Spende: %(amount)s %(currency)s an %(campaign)s."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__count_paid
+#: model:ir.ui.menu,name:payment_blokbay_donation.menu_blokbay_donations
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_campaign_form
+msgid "Donations"
+msgstr "Spenden"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__name
+msgid "Donor"
+msgstr "Spender"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__email
+msgid "Email"
+msgstr "E-Mail"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Email (for the receipt)"
+msgstr "E-Mail (für die Quittung)"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_follower_ids
+msgid "Followers"
+msgstr "Follower"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Follower (Partner)"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__allow_custom
+msgid "Custom Amount"
+msgstr "Freier Betrag"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/controllers/main.py:0
+msgid "From %(min)s to %(max)s %(currency)s."
+msgstr "Von %(min)s bis %(max)s %(currency)s."
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_campaign_form
+msgid ""
+"General fund\n"
+"Scholarships\n"
+"Equipment"
+msgstr ""
+"Allgemeiner Fonds\n"
+"Stipendien\n"
+"Ausrüstung"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_search
+msgid "Group By"
+msgstr "Gruppieren nach"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__has_message
+msgid "Has Message"
+msgstr "Hat eine Nachricht"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__id
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__id
+msgid "ID"
+msgstr "ID"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Falls markiert, erfordern neue Nachrichten Ihre Aufmerksamkeit."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation__message_has_error
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Falls markiert, weisen einige Nachrichten einen Zustellungsfehler auf."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_is_follower
+msgid "Is Follower"
+msgstr "Ist Follower"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__write_uid
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__write_uid
+msgid "Last Updated by"
+msgstr "Zuletzt aktualisiert von"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__write_date
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__write_date
+msgid "Last Updated on"
+msgstr "Zuletzt aktualisiert am"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Links are not allowed in the message."
+msgstr "Links sind in der Nachricht nicht erlaubt."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__max_amount
+msgid "Maximum"
+msgstr "Maximum"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message
+msgid "Message"
+msgstr "Nachricht"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Message (optional)"
+msgstr "Nachricht (optional)"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_has_error
+msgid "Message Delivery error"
+msgstr "Nachricht mit Zustellungsfehler"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_ids
+msgid "Messages"
+msgstr "Nachrichten"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__min_amount
+msgid "Minimum"
+msgstr "Minimum"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__network
+msgid "Network"
+msgstr "Netzwerk"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_thanks
+msgid "No funds were sent. You can try again."
+msgstr "Es wurden keine Mittel gesendet. Sie können es erneut versuchen."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields.selection,name:payment_blokbay_donation.selection__blokbay_donation__state__cancel
+msgid "Not paid"
+msgstr "Nicht bezahlt"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Anzahl der Aktionen"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_has_error_counter
+msgid "Number of errors"
+msgstr "Anzahl der Fehler"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Anzahl der Nachrichten, die eine Aktion erfordern"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Anzahl der Nachrichten mit Zustellungsfehler."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation_campaign__purposes
+msgid "One per line. The donor chooses one; empty = no choice."
+msgstr "Einer pro Zeile. Der Spender wählt einen; leer = keine Auswahl."
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_campaign_form
+msgid "Open page"
+msgstr "Seite öffnen"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Other amount"
+msgstr "Anderer Betrag"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__url
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_search
+msgid "Page"
+msgstr "Seite"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields.selection,name:payment_blokbay_donation.selection__blokbay_donation__state__paid
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_search
+msgid "Paid"
+msgstr "Bezahlt"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__paid_date
+msgid "Paid Date"
+msgstr "Zahlungsdatum"
+
+#. module: payment_blokbay_donation
+#: model:ir.model,name:payment_blokbay_donation.model_payment_transaction
+msgid "Payment Transaction"
+msgstr "Zahlungstransaktion"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__is_published
+msgid "Published"
+msgstr "Veröffentlicht"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__purpose
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_search
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Purpose"
+msgstr "Zweck"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__purposes
+msgid "Purposes"
+msgstr "Verwendungszwecke"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__rating_ids
+msgid "Ratings"
+msgstr "Bewertungen"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_thanks
+msgid "Refresh"
+msgstr "Aktualisieren"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "SMS-Zustellungsfehler"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation_campaign__suggested
+msgid "Separated by commas; decimals with a dot."
+msgstr "Durch Kommas getrennt; Dezimalstellen mit Punkt."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__sequence
+msgid "Sequence"
+msgstr "Sequenz"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields.selection,name:payment_blokbay_donation.selection__blokbay_donation__state__draft
+msgid "Started"
+msgstr "Begonnen"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__state
+msgid "State"
+msgstr "Status"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__suggested
+msgid "Suggested Amounts"
+msgstr "Vorgeschlagene Beträge"
+
+#. module: payment_blokbay_donation
+#: model:blokbay.donation.campaign,name:payment_blokbay_donation.campaign_default
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_campaign_form
+msgid "Support our work"
+msgstr "Unterstützen Sie unsere Arbeit"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Thank you for your donation to %s"
+msgstr "Vielen Dank für Ihre Spende an %s"
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Thank you for your donation."
+msgstr "Vielen Dank für Ihre Spende."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+#: model:blokbay.donation.campaign,thanks_message:payment_blokbay_donation.campaign_default
+msgid "Thank you for your donation. It goes straight to our wallet and helps our work."
+msgstr "Vielen Dank für Ihre Spende. Sie geht direkt an unsere Wallet und unterstützt unsere Arbeit."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "Thank you, %s"
+msgstr "Vielen Dank, %s"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__send_thanks_email
+msgid "Thank-you Email"
+msgstr "Dankes-E-Mail"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__thanks_message
+msgid "Thank-you Message"
+msgstr "Dankesnachricht"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "The crypto payment could not be started. Try again in a few minutes."
+msgstr "Die Krypto-Zahlung konnte nicht gestartet werden. Versuchen Sie es in einigen Minuten erneut."
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_thanks
+msgid "The donation was not completed"
+msgstr "Die Spende wurde nicht abgeschlossen"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation__anonymous
+msgid "The donor asked not to be named in public."
+msgstr "Der Spender möchte nicht öffentlich genannt werden."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "The maximum must be higher than the minimum."
+msgstr "Das Maximum muss höher als das Minimum sein."
+
+#. module: payment_blokbay_donation
+#. odoo-python
+#: code:addons/payment_blokbay_donation/models/donation.py:0
+msgid "The minimum is at least 1.00 USD."
+msgstr "Das Minimum beträgt mindestens 1,00 USD."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation_campaign__slug
+msgid "The page is /crypto-donation/<address>."
+msgstr "Die Seite ist /crypto-donation/<adresse>."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.constraint,message:payment_blokbay_donation.constraint_blokbay_donation_campaign_slug_uniq
+msgid "This address is already used by another donation page."
+msgstr "Diese Adresse wird bereits von einer anderen Spendenseite verwendet."
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_page
+msgid "This page is not published: only your team can see it."
+msgstr "Diese Seite ist nicht veröffentlicht: Nur Ihr Team sieht sie."
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__name
+msgid "Title"
+msgstr "Bezeichnung"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Too many donations from this connection in the last hour. Try again later."
+msgstr "Zu viele Spenden von dieser Verbindung in der letzten Stunde. Versuchen Sie es später erneut."
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.blokbay_donation_list
+msgid "Total"
+msgstr "Gesamt"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation_campaign__total_paid
+msgid "Total Paid"
+msgstr "Bezahlt insgesamt"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__transaction_id
+msgid "Transaction"
+msgstr "Transaktion"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "USDT, USDC, ETH, BTC or SOL, from your wallet or an exchange. The donation goes straight to our wallet."
+msgstr "USDT, USDC, ETH, BTC oder SOL, aus Ihrer Wallet oder von einer Börse. Die Spende geht direkt an unsere Wallet."
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_thanks
+msgid "Waiting for your payment"
+msgstr "Wartet auf Ihre Zahlung"
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Website"
+msgstr "Website"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,field_description:payment_blokbay_donation.field_blokbay_donation__website_message_ids
+msgid "Website Messages"
+msgstr "Website-Nachrichten"
+
+#. module: payment_blokbay_donation
+#: model:ir.model.fields,help:payment_blokbay_donation.field_blokbay_donation__website_message_ids
+msgid "Website communication history"
+msgstr "Website-Kommunikationsverlauf"
+
+#. module: payment_blokbay_donation
+#: model:blokbay.donation.campaign,purposes:payment_blokbay_donation.campaign_default
+msgid "Where it is needed most"
+msgstr "Wo es am meisten gebraucht wird"
+
+#. module: payment_blokbay_donation
+#: model:blokbay.donation.campaign,description:payment_blokbay_donation.campaign_default
+msgid "Your donation in crypto goes straight to our wallet, with no intermediary holding the funds."
+msgstr "Ihre Krypto-Spende geht direkt an unsere Wallet, ohne Vermittler, der die Mittel verwahrt."
+
+#. module: payment_blokbay_donation
+#: model_terms:ir.ui.view,arch_db:payment_blokbay_donation.donation_form
+msgid "Your name"
+msgstr "Ihr Name"

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo noupdate="1">
+    <record id="campaign_default" model="blokbay.donation.campaign">
+        <field name="name">Support our work</field>
+        <field name="slug">donate</field>
+        <field name="currency_id" ref="base.USD"/>
+        <field name="description">Your donation in crypto goes straight to our wallet, with no intermediary holding the funds.</field>
+        <field name="purposes">Where it is needed most</field>
+        <field name="is_published" eval="False"/>
+    </record>
+</odoo>

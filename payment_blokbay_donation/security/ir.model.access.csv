@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_blokbay_donation_campaign_public,blokbay.donation.campaign public,model_blokbay_donation_campaign,base.group_public,1,0,0,0
+access_blokbay_donation_campaign_portal,blokbay.donation.campaign portal,model_blokbay_donation_campaign,base.group_portal,1,0,0,0
+access_blokbay_donation_campaign_user,blokbay.donation.campaign user,model_blokbay_donation_campaign,base.group_user,1,0,0,0
+access_blokbay_donation_campaign_designer,blokbay.donation.campaign designer,model_blokbay_donation_campaign,website.group_website_designer,1,1,1,1
+access_blokbay_donation_designer,blokbay.donation designer,model_blokbay_donation,website.group_website_designer,1,1,0,1
